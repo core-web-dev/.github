@@ -2,6 +2,8 @@
 
 [Открыть демо CoreWeb](https://coreweb.studio/ru/cases/product-motion?utm_source=github&utm_medium=referral&utm_campaign=coreweb_referrals_2026&utm_content=cw_lens) · [English demo](https://coreweb.studio/cases/product-motion?utm_source=github&utm_medium=referral&utm_campaign=coreweb_referrals_2026&utm_content=cw_lens)
 
+Два примера для обсуждения с командой в одном PDF. [Объектив и светильник](CoreWeb-3D-ru.pdf) · [Lens and lamp examples in English](CoreWeb-3D-en.pdf)
+
 [Как принять 3D-анимацию товара](acceptance.md) · [English acceptance checklist](acceptance.md#english-checklist)
 
 [Подготовить задание для студии](https://coreweb.studio/ru/services/3d-animation?utm_source=github&utm_medium=referral&utm_campaign=coreweb_referrals_2026&utm_content=cw_lens#scope) · [Build a 3D animation brief](https://coreweb.studio/services/3d-animation?utm_source=github&utm_medium=referral&utm_campaign=coreweb_referrals_2026&utm_content=cw_lens#scope)
