@@ -6,6 +6,10 @@
 
 [Подготовить задание для студии](https://coreweb.studio/ru/services/3d-animation?utm_source=github&utm_medium=referral&utm_campaign=coreweb_referrals_2026&utm_content=cw_lens#scope) · [Build a 3D animation brief](https://coreweb.studio/services/3d-animation?utm_source=github&utm_medium=referral&utm_campaign=coreweb_referrals_2026&utm_content=cw_lens#scope)
 
+## Сравнить отделку светильника
+
+[Три цвета и два основания](lamp/README.md). В примере есть шейдер, программа подготовки кадров и все шесть вариантов. На странице товара достаточно менять изображение при выборе цвета и материала.
+
 ## Разобрать объектив
 
 В проекте на Vue 3 поместите `OpticsDemo.vue` рядом со своей страницей. Компонент строит векторную проекцию семи деталей. У него нет внешних моделей, текстур и сетевых запросов.
