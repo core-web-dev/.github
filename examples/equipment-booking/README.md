@@ -17,7 +17,7 @@
 
 Учитывайте только те заявки, которые занимают оборудование. Пример охватывает один день и один тип техники. Для реального сервиса отдельно решите, когда снимаются неоплаченные резервы и как исключить одновременное подтверждение последнего прибора двумя менеджерами. Этот локальный расчёт не записывает брони в базу.
 
-[Разбор работы студии CoreWeb](https://coreweb.studio/ru/cases/equipment-booking) · [Сайт с онлайн-записью](https://coreweb.studio/ru/solutions/service-business)
+[Разбор работы студии CoreWeb](https://coreweb.studio/ru/cases/equipment-booking?utm_source=github&utm_medium=referral&utm_campaign=coreweb_referrals_2026&utm_content=cw_booking) · [Сайт с онлайн-записью](https://coreweb.studio/ru/solutions/service-business?utm_source=github&utm_medium=referral&utm_campaign=coreweb_referrals_2026&utm_content=cw_booking)
 
 ## Can a third photographer book a light?
 
@@ -25,4 +25,4 @@ There are three lights. One shoot uses two from 10 to 11. Another uses one until
 
 Run `node --test availability.test.mjs` with Node.js 24. The six tests use synthetic examples for one day, with immediate handover. They check availability only. Concurrent writes and physical setup time are outside the example.
 
-[Read the case study](https://coreweb.studio/cases/equipment-booking) · [Booking websites](https://coreweb.studio/solutions/service-business)
+[Read the case study](https://coreweb.studio/cases/equipment-booking?utm_source=github&utm_medium=referral&utm_campaign=coreweb_referrals_2026&utm_content=cw_booking) · [Booking websites](https://coreweb.studio/solutions/service-business?utm_source=github&utm_medium=referral&utm_campaign=coreweb_referrals_2026&utm_content=cw_booking)

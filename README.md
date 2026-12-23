@@ -32,4 +32,4 @@
 
 Например, при проверке TEST-02 форма показала одно подтверждение, а в тестовой CRM появились две карточки. После исправления повторите двойной клик и проверьте, что отдельная новая заявка с другой задачей по-прежнему проходит.
 
-[Собрать и скачать протокол приёмки интеграции](https://coreweb.studio/ru/tools/integration-acceptance) · [Как мы устроили работу с заявками в CoreWeb](https://coreweb.studio/ru/cases/coreweb-crm) · [Связаться со студией](https://coreweb.studio/ru#brief)
+[Собрать и скачать протокол приёмки интеграции](https://coreweb.studio/ru/tools/integration-acceptance?utm_source=github&utm_medium=referral&utm_campaign=coreweb_referrals_2026&utm_content=cw_integration) · [Как мы устроили работу с заявками в CoreWeb](https://coreweb.studio/ru/cases/coreweb-crm) · [Связаться со студией](https://coreweb.studio/ru?utm_source=github&utm_medium=referral&utm_campaign=coreweb_referrals_2026&utm_content=cw_studio#brief)

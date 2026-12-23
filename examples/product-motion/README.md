@@ -1,6 +1,6 @@
 # Интерактивная анимация продукта
 
-[Открыть демо CoreWeb](https://coreweb.studio/ru/cases/product-motion) · [English demo](https://coreweb.studio/cases/product-motion)
+[Открыть демо CoreWeb](https://coreweb.studio/ru/cases/product-motion?utm_source=github&utm_medium=referral&utm_campaign=coreweb_referrals_2026&utm_content=cw_lens) · [English demo](https://coreweb.studio/cases/product-motion?utm_source=github&utm_medium=referral&utm_campaign=coreweb_referrals_2026&utm_content=cw_lens)
 
 ## Разобрать объектив
 
