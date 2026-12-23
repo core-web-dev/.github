@@ -1,0 +1,230 @@
+[
+  {
+    "id": 1,
+    "service": [
+      "motion",
+      "Теперь хотим, чтобы прямо на нём можно было пальцем раздвинуть детали насоса в трёхмерной сцене."
+    ],
+    "assets": [
+      "ready",
+      "Чертежи вышлем после согласования."
+    ],
+    "deadline": [
+      "unspecified",
+      ""
+    ],
+    "budget": [
+      "unspecified",
+      ""
+    ]
+  },
+  {
+    "id": 2,
+    "service": [
+      "integration",
+      "Нужно, чтобы каждый заказ из корзины сам попадал в учётную систему."
+    ],
+    "assets": [
+      "conflict",
+      "Описание интерфейса обмена у нас на руках. При этом у нас вообще нет описания этого же интерфейса обмена."
+    ],
+    "deadline": [
+      "set",
+      "Приёмка строго 18 мая 2027 года."
+    ],
+    "budget": [
+      "set",
+      "Больше 120 тысяч рублей потратить не можем."
+    ]
+  },
+  {
+    "id": 3,
+    "service": [
+      "landing",
+      "Под новый запуск нужна отдельная одностраничная страница с одной формой."
+    ],
+    "assets": [
+      "missing",
+      "Текст и фотографии предстоит сделать вам с нуля."
+    ],
+    "deadline": [
+      "conflict",
+      "В договор просят поставить сдачу ровно 2 марта 2027 года, а в заявке требуют сдачу ровно 9 марта 2027 года."
+    ],
+    "budget": [
+      "unspecified",
+      ""
+    ]
+  },
+  {
+    "id": 4,
+    "service": [
+      "support",
+      "С обновлением исчезла кнопка оплаты на телефонах, верните её на место."
+    ],
+    "assets": [
+      "unspecified",
+      ""
+    ],
+    "deadline": [
+      "unspecified",
+      ""
+    ],
+    "budget": [
+      "conflict",
+      "На исправление выделена фиксированная сумма 35 тысяч рублей. В техзадании за это же исправление указана фиксированная оплата 50 тысяч рублей."
+    ]
+  },
+  {
+    "id": 5,
+    "service": [
+      "unclear",
+      ""
+    ],
+    "assets": [
+      "unspecified",
+      ""
+    ],
+    "deadline": [
+      "unspecified",
+      ""
+    ],
+    "budget": [
+      "set",
+      "На весь проект можем выделить до 200 тысяч рублей."
+    ]
+  },
+  {
+    "id": 6,
+    "service": [
+      "bilingual",
+      "Сделайте так, чтобы на каждой его странице посетитель мог переключаться между русским и казахским."
+    ],
+    "assets": [
+      "ready",
+      "Обе версии текстов подготовим сами."
+    ],
+    "deadline": [
+      "set",
+      "Сдать нужно не позднее 1 июня 2027 года."
+    ],
+    "budget": [
+      "unspecified",
+      ""
+    ]
+  },
+  {
+    "id": 7,
+    "service": [
+      "motion",
+      "We want shoppers to pull a three-dimensional gearbox apart on the existing product page."
+    ],
+    "assets": [
+      "missing",
+      "We have no model or drawings. Can you build the model from scratch?"
+    ],
+    "deadline": [
+      "conflict",
+      "Delivery must be exactly on 8 February 2027. The retailer requires delivery of that same work exactly on 15 February 2027."
+    ],
+    "budget": [
+      "set",
+      "Our cap is GBP 4000."
+    ]
+  },
+  {
+    "id": 8,
+    "service": [
+      "landing",
+      "For the trade fair we want one standalone web page devoted to collecting demo bookings."
+    ],
+    "assets": [
+      "ready",
+      "Our copy and images are ready."
+    ],
+    "deadline": [
+      "unspecified",
+      ""
+    ],
+    "budget": [
+      "conflict",
+      "The fee for this page is fixed at EUR 900. Purchasing says the fee for this very page is fixed at EUR 1200."
+    ]
+  },
+  {
+    "id": 9,
+    "service": [
+      "bilingual",
+      "Visitors should be able to read every page in French as well and switch back without losing their place."
+    ],
+    "assets": [
+      "conflict",
+      "We have the complete French translation. We also have no French translation of any page."
+    ],
+    "deadline": [
+      "unspecified",
+      ""
+    ],
+    "budget": [
+      "unspecified",
+      ""
+    ]
+  },
+  {
+    "id": 10,
+    "service": [
+      "support",
+      "Now the checkout freezes when a coupon is applied. Please get it working again by 12 March 2027."
+    ],
+    "assets": [
+      "unspecified",
+      ""
+    ],
+    "deadline": [
+      "set",
+      "Please get it working again by 12 March 2027."
+    ],
+    "budget": [
+      "unspecified",
+      ""
+    ]
+  },
+  {
+    "id": 11,
+    "service": [
+      "integration",
+      "A form submission on our existing site should open a ticket in the help desk automatically."
+    ],
+    "assets": [
+      "ready",
+      "We will supply the field mapping and API documentation."
+    ],
+    "deadline": [
+      "conflict",
+      "The handover date must be 3 May 2027. The operations team insists that the same handover must take place on 5 May 2027."
+    ],
+    "budget": [
+      "unspecified",
+      ""
+    ]
+  },
+  {
+    "id": 12,
+    "service": [
+      "unclear",
+      ""
+    ],
+    "assets": [
+      "missing",
+      "We have no content or source files to supply."
+    ],
+    "deadline": [
+      "set",
+      "Whatever we choose must be delivered by 30 September 2027."
+    ],
+    "budget": [
+      "unspecified",
+      ""
+    ]
+  }
+]

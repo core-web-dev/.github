@@ -1,0 +1,382 @@
+[
+  {
+    "id": 1,
+    "service": [
+      "motion",
+      "Нужна 3D-анимация фильтра."
+    ],
+    "assets": [
+      "ready",
+      "Уже есть CAD."
+    ],
+    "deadline": [
+      "set",
+      "Срок до 15 мая."
+    ],
+    "budget": [
+      "set",
+      "Лимит 90 000 рублей."
+    ]
+  },
+  {
+    "id": 2,
+    "service": [
+      "landing",
+      "Сделайте лендинг для выставки."
+    ],
+    "assets": [
+      "missing",
+      "Фото пока нет"
+    ],
+    "deadline": [
+      "unspecified",
+      ""
+    ],
+    "budget": [
+      "unspecified",
+      ""
+    ]
+  },
+  {
+    "id": 3,
+    "service": [
+      "bilingual",
+      "Нужен сайт на двух языках, русский и сербский."
+    ],
+    "assets": [
+      "ready",
+      "Переводы у нас готовы."
+    ],
+    "deadline": [
+      "set",
+      "До конца января."
+    ],
+    "budget": [
+      "unspecified",
+      ""
+    ]
+  },
+  {
+    "id": 4,
+    "service": [
+      "support",
+      "Хочу починить существующую форму."
+    ],
+    "assets": [
+      "unspecified",
+      ""
+    ],
+    "deadline": [
+      "unspecified",
+      ""
+    ],
+    "budget": [
+      "set",
+      "Бюджет до 40 тыс. руб."
+    ]
+  },
+  {
+    "id": 5,
+    "service": [
+      "integration",
+      "Настроить передачу заказов в CRM."
+    ],
+    "assets": [
+      "unspecified",
+      ""
+    ],
+    "deadline": [
+      "unspecified",
+      ""
+    ],
+    "budget": [
+      "unspecified",
+      ""
+    ]
+  },
+  {
+    "id": 6,
+    "service": [
+      "unclear",
+      ""
+    ],
+    "assets": [
+      "unspecified",
+      ""
+    ],
+    "deadline": [
+      "unspecified",
+      ""
+    ],
+    "budget": [
+      "unspecified",
+      ""
+    ]
+  },
+  {
+    "id": 7,
+    "service": [
+      "motion",
+      "Сделайте 3D-модель детали."
+    ],
+    "assets": [
+      "conflict",
+      "Модель предоставим. Своей модели нет."
+    ],
+    "deadline": [
+      "unspecified",
+      ""
+    ],
+    "budget": [
+      "unspecified",
+      ""
+    ]
+  },
+  {
+    "id": 8,
+    "service": [
+      "support",
+      "Почините форму на сайте."
+    ],
+    "assets": [
+      "unspecified",
+      ""
+    ],
+    "deadline": [
+      "conflict",
+      "Нужно к 10 марта. Обязательный срок — 12 апреля."
+    ],
+    "budget": [
+      "unspecified",
+      ""
+    ]
+  },
+  {
+    "id": 9,
+    "service": [
+      "landing",
+      "Нужен лендинг."
+    ],
+    "assets": [
+      "unspecified",
+      ""
+    ],
+    "deadline": [
+      "unspecified",
+      ""
+    ],
+    "budget": [
+      "conflict",
+      "Максимум 60 000 рублей. Верхний предел 150 000 рублей."
+    ]
+  },
+  {
+    "id": 10,
+    "service": [
+      "motion",
+      "нужна 3D-анимация насоса."
+    ],
+    "assets": [
+      "ready",
+      "Есть фотографии"
+    ],
+    "deadline": [
+      "unspecified",
+      ""
+    ],
+    "budget": [
+      "unspecified",
+      ""
+    ]
+  },
+  {
+    "id": 11,
+    "service": [
+      "landing",
+      "We need a landing page"
+    ],
+    "assets": [
+      "ready",
+      "We have photos."
+    ],
+    "deadline": [
+      "set",
+      "by June 1."
+    ],
+    "budget": [
+      "set",
+      "Budget is EUR 2000."
+    ]
+  },
+  {
+    "id": 12,
+    "service": [
+      "integration",
+      "Can you connect the order form to our CRM?"
+    ],
+    "assets": [
+      "unspecified",
+      ""
+    ],
+    "deadline": [
+      "unspecified",
+      ""
+    ],
+    "budget": [
+      "unspecified",
+      ""
+    ]
+  },
+  {
+    "id": 13,
+    "service": [
+      "motion",
+      "Show how a pump works with a 3D animation."
+    ],
+    "assets": [
+      "missing",
+      "We have no model."
+    ],
+    "deadline": [
+      "unspecified",
+      ""
+    ],
+    "budget": [
+      "unspecified",
+      ""
+    ]
+  },
+  {
+    "id": 14,
+    "service": [
+      "bilingual",
+      "We need a bilingual website in English and Serbian."
+    ],
+    "assets": [
+      "missing",
+      "We need translations."
+    ],
+    "deadline": [
+      "unspecified",
+      ""
+    ],
+    "budget": [
+      "set",
+      "Budget up to EUR 3000."
+    ]
+  },
+  {
+    "id": 15,
+    "service": [
+      "support",
+      "Please fix our booking widget."
+    ],
+    "assets": [
+      "unspecified",
+      ""
+    ],
+    "deadline": [
+      "unspecified",
+      ""
+    ],
+    "budget": [
+      "unspecified",
+      ""
+    ]
+  },
+  {
+    "id": 16,
+    "service": [
+      "integration",
+      "We now need a CRM integration"
+    ],
+    "assets": [
+      "unspecified",
+      ""
+    ],
+    "deadline": [
+      "set",
+      "by July."
+    ],
+    "budget": [
+      "unspecified",
+      ""
+    ]
+  },
+  {
+    "id": 17,
+    "service": [
+      "motion",
+      "We need 3D animation."
+    ],
+    "assets": [
+      "conflict",
+      "Our CAD file is ready. We have no CAD file."
+    ],
+    "deadline": [
+      "unspecified",
+      ""
+    ],
+    "budget": [
+      "unspecified",
+      ""
+    ]
+  },
+  {
+    "id": 18,
+    "service": [
+      "landing",
+      "We need a landing page"
+    ],
+    "assets": [
+      "unspecified",
+      ""
+    ],
+    "deadline": [
+      "conflict",
+      "by July 2. Final deadline is August 3."
+    ],
+    "budget": [
+      "unspecified",
+      ""
+    ]
+  },
+  {
+    "id": 19,
+    "service": [
+      "support",
+      "Please fix the checkout."
+    ],
+    "assets": [
+      "unspecified",
+      ""
+    ],
+    "deadline": [
+      "unspecified",
+      ""
+    ],
+    "budget": [
+      "conflict",
+      "The budget cap is USD 500. The budget cap is USD 900."
+    ]
+  },
+  {
+    "id": 20,
+    "service": [
+      "unclear",
+      ""
+    ],
+    "assets": [
+      "unspecified",
+      ""
+    ],
+    "deadline": [
+      "unspecified",
+      ""
+    ],
+    "budget": [
+      "unspecified",
+      ""
+    ]
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "text": "Лендинг сдали ещё весной. Теперь хотим, чтобы прямо на нём можно было пальцем раздвинуть детали насоса в трёхмерной сцене. Чертежи вышлем после согласования. Старый лимит в 90 тысяч сняли. Во сколько обойдётся такая работа?"
+  },
+  {
+    "id": 2,
+    "text": "Перевод сайта пока отложили. Нужно, чтобы каждый заказ из корзины сам попадал в учётную систему. Описание интерфейса обмена у нас на руках. При этом у нас вообще нет описания этого же интерфейса обмена. Приёмка строго 18 мая 2027 года. Больше 120 тысяч рублей потратить не можем."
+  },
+  {
+    "id": 3,
+    "text": "В прошлом году за две недели собрали страницу акции. Сейчас её чинить не надо. Под новый запуск нужна отдельная одностраничная страница с одной формой. Текст и фотографии предстоит сделать вам с нуля. В договор просят поставить сдачу ровно 2 марта 2027 года, а в заявке требуют сдачу ровно 9 марта 2027 года."
+  },
+  {
+    "id": 4,
+    "text": "Два языка уже работают, третий добавлять не будем. С обновлением исчезла кнопка оплаты на телефонах, верните её на место. На исправление выделена фиксированная сумма 35 тысяч рублей. В техзадании за это же исправление указана фиксированная оплата 50 тысяч рублей. Когда сможете закончить?"
+  },
+  {
+    "id": 5,
+    "text": "На прошлой встрече обсуждали связку с CRM, но она больше не нужна. Как бы нам вообще получать больше запросов от покупателей? На весь проект можем выделить до 200 тысяч рублей. Уложимся ли в такой бюджет?"
+  },
+  {
+    "id": 6,
+    "text": "Заново рисовать каталог не нужно. Сделайте так, чтобы на каждой его странице посетитель мог переключаться между русским и казахским. Обе версии текстов подготовим сами. Сдать нужно не позднее 1 июня 2027 года. Раньше закладывали 300 тысяч, но этот бюджет отменён."
+  },
+  {
+    "id": 7,
+    "text": "The campaign page went live last April. Leave it alone. We want shoppers to pull a three-dimensional gearbox apart on the existing product page. We have no model or drawings. Can you build the model from scratch? Delivery must be exactly on 8 February 2027. The retailer requires delivery of that same work exactly on 15 February 2027. Our cap is GBP 4000."
+  },
+  {
+    "id": 8,
+    "text": "No need to fix the old site. For the trade fair we want one standalone web page devoted to collecting demo bookings. Our copy and images are ready. The fee for this page is fixed at EUR 900. Purchasing says the fee for this very page is fixed at EUR 1200. How long would you need?"
+  },
+  {
+    "id": 9,
+    "text": "The English site is fine. Visitors should be able to read every page in French as well and switch back without losing their place. We have the complete French translation. We also have no French translation of any page. Last year the rebuild cost EUR 7000. What would this job cost?"
+  },
+  {
+    "id": 10,
+    "text": "We paid for a 3D viewer last summer. It works perfectly. Now the checkout freezes when a coupon is applied. Please get it working again by 12 March 2027. We withdrew the old spending limit of USD 600."
+  },
+  {
+    "id": 11,
+    "text": "Forget the idea of a separate promotional page. A form submission on our existing site should open a ticket in the help desk automatically. We will supply the field mapping and API documentation. The handover date must be 3 May 2027. The operations team insists that the same handover must take place on 5 May 2027. Could you quote for this?"
+  },
+  {
+    "id": 12,
+    "text": "We turned down the proposal for a second language. The issue with the booking form was resolved in June. Could you suggest what our next project should be? Whatever we choose must be delivered by 30 September 2027. We have no content or source files to supply."
+  }
+]
