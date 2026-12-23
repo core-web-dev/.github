@@ -4,6 +4,8 @@
 
 ## Что мы сделали
 
+- [Интерактивная 3D-анимация объектива](https://coreweb.studio/ru/cases/product-motion). В демо можно разобрать объектив на детали и посмотреть, как они соединяются. [Код демо и управление кадрами на телефоне](https://github.com/core-web-dev/.github/tree/main/examples/product-motion).
+- [Бронирование техники в фотостудии](https://coreweb.studio/ru/cases/equipment-booking). Показываем, как проверить, хватит ли оборудования на две съёмки, которые пересекаются по времени.
 - [Сайт барбершопа The Gentlemen’s](https://coreweb.studio/ru/cases/the-gentlemens). Посетитель смотрит услуги и цены, выбирает мастера и переходит к записи в YCLIENTS.
 - [Календарь OnlyPlanes](https://coreweb.studio/ru/cases/aviation-guide). Связали русские и английские страницы событий, добавили поиск по месяцу, типу события и тексту.
 - [CRM для нашей студии](https://coreweb.studio/ru/cases/coreweb-crm). Объединили в карточке обращения источник перехода, договорённости и следующую задачу менеджера.
