@@ -4,7 +4,7 @@
 
 ## Что мы сделали
 
-- [Интерактивная 3D-анимация объектива](https://coreweb.studio/ru/cases/product-motion?utm_source=github&utm_medium=referral&utm_campaign=coreweb_referrals_2026&utm_content=cw_lens). В демо можно разобрать объектив на детали и посмотреть, как они соединяются. [Код демо и управление кадрами на телефоне](https://github.com/core-web-dev/.github/tree/main/examples/product-motion).
+- [Интерактивная 3D-анимация объектива](https://coreweb.studio/ru/cases/product-motion?utm_source=github&utm_medium=referral&utm_campaign=coreweb_referrals_2026&utm_content=cw_lens). В демо можно разобрать объектив на детали и посмотреть, как они соединяются. [Код демо и управление кадрами на телефоне](https://github.com/core-web-dev/.github/tree/main/examples/product-motion). [Составить задание на 3D-анимацию](https://coreweb.studio/ru/services/3d-animation?utm_source=github&utm_medium=referral&utm_campaign=coreweb_referrals_2026&utm_content=cw_lens#scope).
 - [Бронирование техники в фотостудии](https://coreweb.studio/ru/cases/equipment-booking?utm_source=github&utm_medium=referral&utm_campaign=coreweb_referrals_2026&utm_content=cw_booking). Показываем, как проверить, хватит ли оборудования на две съёмки, которые пересекаются по времени. [Шесть проверок на примере проката света](https://github.com/core-web-dev/.github/tree/main/examples/equipment-booking).
 - [Сайт барбершопа The Gentlemen’s](https://coreweb.studio/ru/cases/the-gentlemens). Посетитель смотрит услуги и цены, выбирает мастера и переходит к записи в YCLIENTS.
 - [Календарь OnlyPlanes](https://coreweb.studio/ru/cases/aviation-guide). Связали русские и английские страницы событий, добавили поиск по месяцу, типу события и тексту.
