@@ -15,6 +15,7 @@
 
 1. [Составьте бриф](https://coreweb.studio/ru/tools/website-brief?utm_source=github&utm_medium=referral&utm_campaign=coreweb_referrals_2026&utm_content=cw_brief). Опишите, кто придёт на сайт и что ему нужно сделать. Бриф можно скачать без регистрации.
 2. [Сравните предложения студий](https://coreweb.studio/ru/tools/proposal-comparison?utm_source=github&utm_medium=referral&utm_campaign=coreweb_referrals_2026&utm_content=cw_comparison). Проверьте, кто переносит материалы, подключает формы и оплачивает сторонние сервисы.
-3. [Проверьте путь заявки до CRM](https://github.com/core-web-dev/.github/blob/main/README.md). В шаблоне есть сценарии для повторного клика, ошибки связи и отказа от аналитики.
+3. [Сверьте условия услуги на двух языках](https://github.com/core-web-dev/.github/tree/main/examples/language-map). На примере экскурсии проверьте, сохраняются ли маршрут и размер группы при смене языка. Внутри есть шаблон для таблицы.
+4. [Проверьте путь заявки до CRM](https://github.com/core-web-dev/.github/blob/main/README.md). В шаблоне есть сценарии для повторного клика, ошибки связи и отказа от аналитики.
 
 [Обсудить проект с CoreWeb](https://coreweb.studio/ru?utm_source=github&utm_medium=referral&utm_campaign=coreweb_referrals_2026&utm_content=cw_studio#brief) · [Website development in English](https://coreweb.studio/services/website?utm_source=github&utm_medium=referral&utm_campaign=coreweb_referrals_2026&utm_content=cw_studio)
