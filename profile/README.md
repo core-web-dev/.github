@@ -2,6 +2,10 @@
 
 [Разрабатываем сайты для бизнеса](https://coreweb.studio/ru/services/website?utm_source=github&utm_medium=referral&utm_campaign=coreweb_referrals_2026&utm_content=cw_studio), подключаем онлайн-запись и CRM. Работаем удалённо из Сербии, общаемся на русском и английском.
 
+[Шесть интерактивных демо](https://coreweb.studio/ru/cases?utm_source=github&utm_medium=referral&utm_campaign=coreweb_referrals_2026&utm_content=cw_studio) · [Try the demos in English](https://coreweb.studio/cases?utm_source=github&utm_medium=referral&utm_campaign=coreweb_referrals_2026&utm_content=cw_studio)
+
+Почему полчаса проката стоят как целые сутки? Когда семье выгоднее взять отдельную корзину воздушного шара? [Попробуйте на примерах и сверьте расчёты](https://github.com/core-web-dev/.github/tree/main/examples/interactive-portfolio).
+
 ## Что мы сделали
 
 - [Интерактивная 3D-анимация объектива](https://coreweb.studio/ru/cases/product-motion?utm_source=github&utm_medium=referral&utm_campaign=coreweb_referrals_2026&utm_content=cw_lens). В демо можно разобрать объектив на детали и посмотреть, как они соединяются. [Код демо и управление кадрами на телефоне](https://github.com/core-web-dev/.github/tree/main/examples/product-motion). [Составить задание на 3D-анимацию](https://coreweb.studio/ru/services/3d-animation?utm_source=github&utm_medium=referral&utm_campaign=coreweb_referrals_2026&utm_content=cw_lens#scope).
