@@ -22,6 +22,8 @@ Choose the Vela GT. Keep the default dates and the 10:00 pickup. Change the retu
 
 Select “Over the lake” for two adults and one child. Seats cost ₽26,200 together. A private basket costs ₽28,600. Add a second child and the seats come to ₽32,800, so the family saves ₽4,200 by flying privately. A fifth passenger rules that option out. Show the capacity next to the price.
 
+[Try the full test with two different orders for ₽32,800](fare-tests/README.md)
+
 ## [What does the upgrade cover?](https://coreweb.studio/showroom/film/en.html)
 
 <a href="https://coreweb.studio/showroom/film/en.html"><img src="https://coreweb.studio/images/portfolio/film.webp" alt="Silver coupe with paint protection film" width="420"></a>
