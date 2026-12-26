@@ -4,6 +4,12 @@
 
 Try changing just one thing in each demo. Check the price, the picture or the draft that comes out. We built all six examples at CoreWeb. Prices and schedules are fictional. Nothing gets booked or sent.
 
+**Six demos in 43 seconds**
+
+[Download the silent video](video/CoreWeb-landscape-en.mp4?raw=true) · [Video transcript](video/CoreWeb-en.vtt)
+
+00:00 Rings · 00:07 Balloon ride · 00:14 Paint protection film · 00:20 Cutaway · 00:27 Car rental · 00:34 Camera lens
+
 ## [What does another half hour cost?](https://coreweb.studio/cases/balt-drive?utm_source=github&utm_medium=referral&utm_campaign=coreweb_referrals_2026&utm_content=cw_studio#balt-drive)
 
 <a href="https://coreweb.studio/cases/balt-drive?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=coreweb_referrals_2026&amp;utm_content=cw_studio#balt-drive"><img src="https://coreweb.studio/images/cases/balt-drive/vela-35.webp" alt="Orange Vela GT coupe" width="420"></a>

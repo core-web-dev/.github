@@ -4,6 +4,12 @@
 
 В каждом примере измените один параметр. Посмотрите, что произойдёт с ценой, изображением или текстом запроса. Все шесть демонстраций мы сделали в CoreWeb. Цены и расписания вымышлены. Заявки и брони никуда не уходят.
 
+**Шесть примеров за 43 секунды**
+
+[Скачать видео без звука](video/CoreWeb-landscape-ru.mp4?raw=true) · [Текст к видео](video/CoreWeb-ru.vtt)
+
+00:00 Кольца · 00:07 Полёт · 00:14 Плёнка · 00:20 Разрез · 00:27 Прокат · 00:34 Объектив
+
 ## [Сколько стоят лишние полчаса?](https://coreweb.studio/ru/cases/balt-drive?utm_source=github&utm_medium=referral&utm_campaign=coreweb_referrals_2026&utm_content=cw_studio#balt-drive)
 
 <a href="https://coreweb.studio/ru/cases/balt-drive?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=coreweb_referrals_2026&amp;utm_content=cw_studio#balt-drive"><img src="https://coreweb.studio/images/cases/balt-drive/vela-35.webp" alt="Оранжевое купе Vela GT" width="420"></a>
